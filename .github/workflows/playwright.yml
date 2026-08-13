@@ -1,26 +1,21 @@
 name: Playwright Tests
 on:
-  workflow_dispatch:
   push:
-    branches: [ main, master ]
+    branches: [ master, main ]
   pull_request:
-    branches: [ main, master ]
-
-workflow_dispatch:
+    branches: [ master, main ]
+  workflow_dispatch:
     inputs:
-        browser:
-        description: 'Browser to run tests on'
+      browser:
+        description: 'Select browser to run tests (Only applies to manual runs)'
         required: true
-        default: 'chromium'
+        default: 'all'
         type: choice
         options:
-            - chromium
-            - firefox
-            - webkit
-
-
-
-
+          - all
+          - chromium
+          - firefox
+          - webkit
 jobs:
   test:
     timeout-minutes: 60

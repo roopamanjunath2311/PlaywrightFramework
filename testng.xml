@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Test suite Roopa"  parallel="classes" thread-count="2">
+    <test name="Regression Tests">
+
+        <classes>
+            <class name="testsPackage.FrameworkBuildTest" />
+            <class name="testsPackage.MoreUIValidations"/>
+        </classes>
+
+    </test>
+</suite>
